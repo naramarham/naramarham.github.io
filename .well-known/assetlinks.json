@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.naramarham.leaveplanner",
+      "sha256_cert_fingerprints": [
+        "FE:8E:27:26:95:A2:21:5F:2F:18:5A:65:BD:11:25:D0:D1:CC:AF:FD:D7:04:47:3B:2B:63:16:DD:7E:08:14:FE"
+      ]
+    }
+  }
+]
